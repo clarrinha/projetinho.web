@@ -1,0 +1,7 @@
+String: Representa texto (ex: "Olá", 'Mundo', `Olá`).
+Number: Representa números, incluindo decimais e inteiros (ex: , ).
+Boolean: Valores lógicos, apenas true (verdadeiro) ou false (falso).
+Undefined: Variável declarada, mas sem valor atribuído (ex: let x;).
+Null: Ausência intencional de valor (ex: let x = null;).
+BigInt: Números inteiros muito grandes, além da capacidade do tipo Number.
+Symbol: Identificador único e imutável. 

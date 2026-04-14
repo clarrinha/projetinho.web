@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Quadrado Interativo</title>
+
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            flex-direction: column;
+        }
+
+        /* Quadrado */
+        #quadrado {
+            width: 150px;
+            height: 150px;
+            background-color: red;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Quadrado clicável -->
+    <div id="quadrado">DESLIGADO</div>
+
+    <script>
+        let ligado = false;
+
+        const quadrado = document.getElementById("quadrado");
+
+        function alternar() {
+            if (ligado === false) {
+                quadrado.style.backgroundColor = "green";
+                quadrado.textContent = "LIGADO";
+                ligado = true;
+            } else {
+                quadrado.style.backgroundColor = "red";
+                quadrado.textContent = "DESLIGADO";
+                ligado = false;
+            }
+        }
+
+        // evento de clique no quadrado
+        quadrado.addEventListener("click", alternar);
+    </script>
+
+</body>
+</html>
